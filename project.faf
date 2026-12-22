@@ -1,8 +1,8 @@
 faf_version: "3.0"
 project:
   name: context-plugin
-  goal: ""
-  main_language: ""
+  goal: "The FAF plugin for any Agent Plugins client: one install gives developers their project's facts in project.faf, scored, and written into AGENTS.md, .cursorrules, CLAUDE.md and GEMINI.md."
+  main_language: JSON
   type: agent-plugin  # found: Agent Plugins plugins/faf/plugin.json, plugins/faf/mcp.json
 stack:
   frontend: Agent Plugins
@@ -14,7 +14,7 @@ stack:
   runtime: slotignored
   database: slotignored
   connection: slotignored
-  hosting: ""
+  hosting: GitHub
   build: slotignored
   cicd: slotignored
   monorepo_tool: slotignored
@@ -25,12 +25,12 @@ stack:
   search: slotignored
   storage: slotignored
 human_context:
-  who: ""
-  what: ""
-  why: ""
-  where: ""
-  when: ""
-  how: ""
+  who: "Developers who use an Agent Plugins client, such as Cursor, and want every AI agent they work with to start from their project's facts."
+  what: "Name a project in chat, and the faf tools create or score its project.faf, fill in what the repo shows, and write AGENTS.md, .cursorrules, CLAUDE.md and GEMINI.md from it."
+  why: "provides persistent project context to the agent, fast, and consistently; so the agent can focus on following instructions from AGENTS.md and other md files related to the project."
+  where: "Runs in any Agent Plugins client (tested in Cursor). Ships from github.com/faf-one/context-plugin; the server comes from npm (faf-mcp, in the MCP Registry as one.faf/faf-mcp). Home: faf.one."
+  when: "Built and first tested in Cursor on 2026-11-20."
+  how: "Two files, no code: plugin.json names it, mcp.json tells the client to start faf-mcp locally over stdio, and faf-mcp does the work with the faf-cli engine. Kept thin on purpose."
 monorepo:
   packages_count: slotignored
   build_orchestrator: slotignored
@@ -39,3 +39,5 @@ monorepo:
   remote_cache: slotignored
 key_files:
   - README.md
+  - plugins/faf/plugin.json
+  - plugins/faf/mcp.json
