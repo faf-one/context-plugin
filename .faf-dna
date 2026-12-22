@@ -1,0 +1,41 @@
+{
+  "birthCertificate": {
+    "born": "2026-12-22T18:49:02.723Z",
+    "birthDNA": 18,
+    "birthDNASource": "init",
+    "projectDNA": "8ff96021a0be4177",
+    "certificate": "FAF-2026-CONTEXTP-2FMS"
+  },
+  "versions": [
+    {
+      "version": "v1.0.0",
+      "timestamp": "2026-12-22T18:49:02.723Z",
+      "score": 18,
+      "changes": [
+        "Birth — initial context"
+      ],
+      "growth": 0
+    }
+  ],
+  "current": {
+    "version": "v1.0.0",
+    "score": 18,
+    "lastSync": "2026-12-22T18:49:02.723Z"
+  },
+  "growth": {
+    "totalGrowth": 0,
+    "daysActive": 0,
+    "milestones": [
+      {
+        "type": "birth",
+        "score": 18,
+        "date": "2026-12-22T18:49:02.723Z",
+        "version": "v1.0.0",
+        "label": "Birth",
+        "emoji": "🐣"
+      }
+    ]
+  },
+  "lastModified": "2026-12-22T18:49:02.724Z",
+  "format": "faf-dna-v1"
+}
