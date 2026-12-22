@@ -1,8 +1,8 @@
 # The FAF plugin for any Agent Plugins client.
 
-One plugin. It carries the `faf-mcp` 4.2.0 server and no skills. The server runs locally over stdio. It keeps a project's facts (stack, goal, commands, who, what, why) in `project.faf` (IANA media type `application/vnd.faf+yaml`), scores how complete that file is, and writes AGENTS.md, .cursorrules, CLAUDE.md, and GEMINI.md from it. Name the project path when you set a project up.
+One plugin. It carries the `faf-mcp` server and no skills. It starts `faf-mcp@latest`, so each start picks up the newest release. The server runs locally over stdio. It keeps a project's facts (stack, goal, commands, who, what, why) in `project.faf` (IANA media type `application/vnd.faf+yaml`), scores how complete that file is, and writes AGENTS.md, .cursorrules, CLAUDE.md, and GEMINI.md from it. Name the project path when you set a project up.
 
-It needs Node.js 22 or later. `faf-mcp@4.2.0` sets `engines.node` to `>=22.0.0`, and `npx` uses that Node to start the server.
+It needs Node.js 22 or later. faf-mcp sets `engines.node` to `>=22.0.0`, and `npx` uses that Node to start the server.
 
 The plugin root is `plugins/faf/` (`plugin.json` is in that directory, not at the repository root). To install it locally in Cursor:
 

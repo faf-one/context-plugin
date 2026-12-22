@@ -4,7 +4,7 @@
     "faf": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "faf-mcp@4.2.0"]
+      "args": ["-y", "faf-mcp@latest"]
     }
   }
 }
