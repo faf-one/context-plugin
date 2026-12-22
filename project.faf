@@ -29,7 +29,7 @@ human_context:
   what: "Name a project in chat, and the faf tools create or score its project.faf, fill in what the repo shows, and write AGENTS.md, .cursorrules, CLAUDE.md and GEMINI.md from it."
   why: "provides persistent project context to the agent, fast, and consistently; so the agent can focus on following instructions from AGENTS.md and other md files related to the project."
   where: "Runs in any Agent Plugins client (tested in Cursor). Ships from github.com/faf-one/context-plugin; the server comes from npm (faf-mcp, in the MCP Registry as one.faf/faf-mcp). Home: faf.one."
-  when: "Built and first tested in Cursor on 2026-11-20."
+  when: "Built and first tested in Cursor on 2026-11-21."
   how: "Two files, no code: plugin.json names it, mcp.json tells the client to start faf-mcp locally over stdio, and faf-mcp does the work with the faf-cli engine. Kept thin on purpose."
 monorepo:
   packages_count: slotignored
